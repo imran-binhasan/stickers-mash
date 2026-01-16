@@ -1,6 +1,7 @@
+import { Link } from "expo-router";
 import { Text, View, StyleSheet } from "react-native";
 
-export default function Main() {
+export default function Index() {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Hello World !</Text>
@@ -13,11 +14,15 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-    backgroundColor: "#b196adff"
+    backgroundColor: "#38363fcc"
   },
   text: {
     fontSize: 20,
-    color: "#333333ff",
-    fontWeight: "bold"
+    color: "#f2f2f2",
+    fontWeight: "semibold"
+  },
+  link: {
+    fontSize: 20,
+    textDecorationLine: "underline",
   }
 });
