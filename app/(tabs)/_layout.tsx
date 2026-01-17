@@ -14,9 +14,9 @@ export default function TabsLayout() {
         backgroundColor: "#25292e",
     }
   }}>
-    <Tabs.Screen name="index" options={{ title: "Home",   
+    <Tabs.Screen name="index" options={{ title: "Home", 
         tabBarIcon: ({color, focused}) => (
-            <Ionicons name = {focused ? 'home-sharp' : 'home-outline'} color={color} size={24}/>
+            <Ionicons name = {focused ? 'home' : 'home-outline'} color={color} size={24}/>
         ),
     }}
     />
