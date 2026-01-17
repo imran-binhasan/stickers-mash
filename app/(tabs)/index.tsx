@@ -11,10 +11,9 @@ export default function Index() {
       <ImageViewer imageSource={PlaceholderImage}/>
     </View>
     <View style={styles.footerContainer}>
-      <Button label="Choose a photo"/>
+      <Button label="Choose a photo" theme='primary'/>
       <Button label="Use this photo"/>
     </View>
-      //another btn
     </View>
   );
 }
@@ -25,14 +24,11 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     backgroundColor: "#25292e",
-    borderWidth:2
   },
   imageContainer: {
     flex: 1,
-    borderWidth:2
   },
   footerContainer: {
      flex: 1/3,
-    borderWidth:2
   }
 });
